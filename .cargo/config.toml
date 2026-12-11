@@ -1,0 +1,4 @@
+# Cross-build the Deck binary from Windows without a Linux toolchain:
+#   cargo build --release -p deck-server --target x86_64-unknown-linux-musl
+[target.x86_64-unknown-linux-musl]
+linker = "rust-lld"

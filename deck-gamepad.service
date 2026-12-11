@@ -1,0 +1,11 @@
+[Unit]
+Description=Steam Deck as a Bluetooth gamepad
+After=bluetooth.target
+
+[Service]
+ExecStart=%h/.local/bin/deck-gamepad
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
